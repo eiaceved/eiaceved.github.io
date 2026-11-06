@@ -134,6 +134,7 @@ body{margin:0;font:15px/1.5 "Source Sans 3",system-ui,sans-serif;background:var(
 .intro .card h3{font-size:19px;font-weight:700;line-height:1.25}
 .intro .card p{font-size:15.5px;color:var(--fg-2);line-height:1.45;margin:6px 0 12px}
 .intro .card .go{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.intro .card .stepn{display:inline-block;font:700 11px var(--mono);letter-spacing:.08em;color:var(--accent-ink);background:var(--accent-soft);border-radius:99px;padding:4px 10px;margin-bottom:8px}
 .intro .btn{font:600 14px/1.2 var(--body);border-radius:8px;padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;display:inline-block}
 .intro .btn:hover{border-color:var(--muted)}
 .intro .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -429,48 +430,17 @@ body{margin:0;font:15px/1.5 "Source Sans 3",system-ui,sans-serif;background:var(
 
 <section class="sec">
   <h2>Where do you want to start?</h2>
-  <p class="sub">Pick the line that sounds most like you.</p>
+  <p class="sub">Follow the steps in order, or jump straight to the line that sounds most like you.</p>
   <div class="grid">
-    <div class="card">
-      <h3>I want to drill mock cases</h3>
-      <p>Twenty-one full cases in McKinsey, BCG, Bain, Big 4 and casebook styles, step by step with timers and worked solutions.</p>
-      <div class="go"><a class="btn primary" href="#mckinsey-harvest-grocers-case">Try a McKinsey case</a><a class="btn" href="#harbor-bank-mock-case">Try a Big 4 case</a></div>
-    </div>
-    <div class="card">
-      <h3>I'm new to case interviews</h3>
-      <p>Learn how to do math out loud, then try CoffeeCo, a short public Bain sample case.</p>
-      <div class="go"><a class="btn primary" href="#case-math-habits">Math habits</a><a class="btn" href="#bain-coffeeco-case">CoffeeCo</a></div>
-    </div>
-    <div class="card">
-      <h3>I have a case interview coming up</h3>
-      <p>Find your firm below and do two of its cases out loud, with the timers on.</p>
-      <div class="go"><a class="btn primary" href="#fernway-ipo-mock-case">Try a PwC case</a></div>
-    </div>
-    <div class="card">
-      <h3>The math trips me up</h3>
-      <p>Twelve short topics with worked examples and calculators. Start with percentages and break-even.</p>
-      <div class="go"><a class="btn primary" href="#case-math-basics">Case Math</a><a class="btn" href="#case-math-breakeven">Break-even</a></div>
-    </div>
-    <div class="card">
-      <h3>I have a behavioral round or online assessment</h3>
-      <p>A situational judgment test with 50 workplace scenarios, a score, and the reasoning behind every answer.</p>
-      <div class="go"><a class="btn primary" href="#behavioral-interview-prep">Behavioral Prep</a></div>
-    </div>
-    <div class="card">
-      <h3>EBITDA and multiples confuse me</h3>
-      <p>How deals are priced, in plain English: why profit gets multiplied, what changes the price, and what doesn't.</p>
-      <div class="go"><a class="btn primary" href="#case-math-value">Deal math</a><a class="btn" href="#understanding-basic-finance">Finance basics</a></div>
-    </div>
-    <div class="card">
-      <h3>I want to sound current</h3>
-      <p>Upcoming IPOs and a watchlist, refreshed daily. Useful for "what deal have you been following?"</p>
-      <div class="go"><a class="btn primary" href="#markets">IPO Calendar</a></div>
-    </div>
-    <div class="card">
-      <h3>Fix my resume</h3>
-      <p>Format guides for Marshall and Leventhal with tap-the-resume tours, tailoring for the exact job, and bullet builders.</p>
-      <div class="go"><a class="btn primary" href="#marshall-resume-workshop">Resume Workshop</a></div>
-    </div>
+    <div class="card"><span class="stepn">1</span><h3>I'm new to case interviews</h3><p>Learn how to do math out loud, then try CoffeeCo, a short public Bain sample case.</p><div class="go"><a class="btn primary" href="#case-math-habits">Math habits</a><a class="btn" href="#bain-coffeeco-case">CoffeeCo</a></div></div>
+    <div class="card"><span class="stepn">2</span><h3>The math trips me up</h3><p>Twelve short topics with worked examples and calculators. Start with percentages and break-even.</p><div class="go"><a class="btn primary" href="#case-math-basics">Case Math</a><a class="btn" href="#case-math-breakeven">Break-even</a></div></div>
+    <div class="card"><span class="stepn">3</span><h3>EBITDA and multiples confuse me</h3><p>How deals are priced, in plain English: why profit gets multiplied, what changes the price, and what doesn't.</p><div class="go"><a class="btn primary" href="#case-math-value">Deal math</a><a class="btn" href="#understanding-basic-finance">Finance basics</a></div></div>
+    <div class="card"><span class="stepn">4</span><h3>I have a behavioral round or online assessment</h3><p>A situational judgment test with 50 workplace scenarios, a score, and the reasoning behind every answer.</p><div class="go"><a class="btn primary" href="#behavioral-interview-prep">Behavioral Prep</a></div></div>
+    <div class="card"><span class="stepn">5</span><h3>I want to drill mock cases</h3><p>Twenty-one full cases in McKinsey, BCG, Bain, Big 4 and casebook styles, step by step with timers and worked solutions.</p><div class="go"><a class="btn primary" href="#mckinsey-harvest-grocers-case">Try a McKinsey case</a><a class="btn" href="#harbor-bank-mock-case">Try a Big 4 case</a></div></div>
+    <div class="card"><span class="stepn">6</span><h3>I have a case interview coming up</h3><p>Find your firm below and do two of its cases out loud, with the timers on.</p><div class="go"><a class="btn primary" href="#fernway-ipo-mock-case">Try a PwC case</a></div></div>
+    <div class="card"><span class="stepn">7</span><h3>I want to sound current</h3><p>Upcoming IPOs and a watchlist, refreshed daily. Useful for “what deal have you been following?”</p><div class="go"><a class="btn primary" href="#markets">IPO Calendar</a></div></div>
+    <div class="card"><span class="stepn">8</span><h3>Fix my resume</h3><p>Format guides for Marshall and Leventhal with tap-the-resume tours, tailoring for the exact job, and bullet builders.</p><div class="go"><a class="btn primary" href="#marshall-resume-workshop">Resume Workshop</a></div></div>
+  
   </div>
 </section>
 
